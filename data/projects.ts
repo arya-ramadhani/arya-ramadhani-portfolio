@@ -14,6 +14,7 @@ export interface Project {
   featured: boolean;
 }
 
+
 export const projects: Project[] = [
   {
     id: "asset-inventory-management",
