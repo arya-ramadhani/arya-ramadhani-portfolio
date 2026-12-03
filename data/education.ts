@@ -12,6 +12,7 @@ export interface Education {
   organizations: Organization[];
 }
 
+
 export const education: Education = {
   institution: "Politeknik Manufaktur Negeri Bangka Belitung",
   degree: "Sarjana Terapan Komputer (S.Tr.Kom)",
